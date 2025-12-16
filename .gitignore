@@ -1,7 +1,7 @@
+
 .env
-.env.*
-node_modules/
-package-lock.json
+
+# Ignore Python virtual environments and cache files
 .venv/
 venv/
 __pycache__/
@@ -19,4 +19,11 @@ npm-debug.log*
 coverage/
 .pytest_cache/
 *.swp
+
+# Ignore photo files
 /photos/*
+.jpeg
+.jpg
+.png
+.heic
+.webp

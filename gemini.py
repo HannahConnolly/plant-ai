@@ -22,7 +22,7 @@ photos_dir = None
 if args.photos:
     photos_dir = Path(args.photos).expanduser()
 elif os.getenv("PHOTO_PATH"):
-    photos_dir = Path(os.getenv("PHOTO_PATH")).expanduser()
+    photos_dir = Path(os.getenv("PHOTO_PATH") or "./photos").expanduser()
 else:
     photos_dir = default_photos_dir
 allowed_ext = {".jpg", ".jpeg", ".png", ".heic", ".webp"}
